@@ -1,0 +1,9 @@
+# Install NVIDIA CUDA PyTorch first, see https://pytorch.org/get-started/locally/
+# A supported NVIDIA driver and a compatible Python version (3.10-3.12) are needed.
+transformers>=4.51,<5
+peft>=0.17,<1
+accelerate>=1.7,<2
+bitsandbytes>=0.46,<1
+safetensors>=0.5,<1
+
+lxml>=5.0,<7.0  # streaming HTML import

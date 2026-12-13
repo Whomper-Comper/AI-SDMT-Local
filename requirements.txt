@@ -1,0 +1,7 @@
+# GUI / parser / MCP dependencies (CPU only). For local GPU training also install requirements-gpu.txt.
+fastapi>=0.115
+uvicorn[standard]>=0.32
+python-multipart>=0.0.12
+lxml>=5.0
+httpx>=0.27
+mcp>=1.2,<2

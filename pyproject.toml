@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "discord-ai-trainer"
+version = "1.0.0"
+description = "Discord archive catalog, pure-black chat browser GUI, Colab training export and MCP server"
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi>=0.115",
+  "uvicorn[standard]>=0.32",
+  "python-multipart>=0.0.12",
+  "lxml>=5.0",
+  "httpx>=0.27",
+  "mcp>=1.2,<2",
+]
+
+[project.scripts]
+discord-ai-gui = "discord_ai_trainer.gui.__main__:main"
+discord-ai-mcp = "discord_ai_trainer.mcp_server.server:main"
+discord-ai-isolate = "discord_ai_trainer.pipeline.isolate_users:main"
+discord-ai-prepare = "discord_ai_trainer.pipeline.prepare_dataset:main"
+discord-ai-train = "discord_ai_trainer.pipeline.train:main"
+discord-ai-chat = "discord_ai_trainer.pipeline.chat:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+discord_ai_trainer = ["gui/static/*"]

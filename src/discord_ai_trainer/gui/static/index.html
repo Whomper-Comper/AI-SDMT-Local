@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>DISCORD ARCHIVE</title>
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<header id="top">
+  <div class="brand">DISCORD ARCHIVE</div>
+  <div id="metrics" class="mono"></div>
+  <div class="spacer"></div>
+  <button id="btn-exports">EXPORTS</button>
+  <button id="btn-archiver">ARCHIVER</button>
+  <button id="btn-import">IMPORT</button>
+  <button id="btn-colab" class="primary">TRAIN IN COLAB</button>
+</header>
+<div id="banner" hidden></div>
+<main id="layout">
+  <aside id="rail">
+    <nav id="tabs">
+      <button data-tab="chats" class="active">CHATS</button>
+      <button data-tab="users">USERS</button>
+      <button data-tab="collections">SETS</button>
+      <button data-tab="tags">TAGS</button>
+    </nav>
+    <div class="rail-tools"><input id="rail-search" type="search" placeholder="filter"><span id="rail-actions"></span></div>
+    <div id="rail-list"></div>
+  </aside>
+  <section id="center">
+    <div id="filterbar">
+      <input id="f-q" type="search" placeholder="search messages  ( / )" autocomplete="off">
+      <input id="f-from" type="date" title="from">
+      <input id="f-to" type="date" title="to">
+      <label class="chk"><input id="f-replies" type="checkbox"> REPLIES</label>
+      <label class="chk"><input id="f-files" type="checkbox"> FILES</label>
+      <label class="chk"><input id="f-starred" type="checkbox"> STARRED</label>
+      <select id="f-excluded" title="excluded messages">
+        <option value="any">ALL</option><option value="hide">HIDE EXCLUDED</option><option value="only">ONLY EXCLUDED</option>
+      </select>
+      <button id="f-sort" title="sort order">OLDEST</button>
+    </div>
+    <div id="scopebar"></div>
+    <div id="bulkbar" hidden></div>
+    <div id="messages"></div>
+    <div id="pager"></div>
+  </section>
+  <aside id="inspector"><div class="empty">SELECT A MESSAGE</div></aside>
+</main>
+<footer id="status"><span id="status-text" class="mono">READY</span><div id="status-bar"><i></i></div></footer>
+<div id="modal-root"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+data/
+models/
+tools/discord-archiver/
+*.egg-info/
+.pytest_cache/
+*.jsonl
+*.jsonl.gz
+*.json.gz
+*.ndjson
+*.ndjson.gz
+users.csv

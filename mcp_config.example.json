@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "discord-ai-trainer": {
+      "command": "<PATH_TO_REPO>\\.venv\\Scripts\\python.exe",
+      "args": [
+        "-m",
+        "discord_ai_trainer.mcp_server.server"
+      ],
+      "env": {
+        "DISCORD_AI_ROOT": "<PATH_TO_REPO>",
+        "PYTHONUTF8": "1"
+      }
+    }
+  }
+}
